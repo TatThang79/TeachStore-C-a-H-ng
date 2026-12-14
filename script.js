@@ -12,7 +12,7 @@ const products = [
         id: 2,
         name: "MacBook Air M3",
         price: "25.000.000đ",
-        image: "https://images.kabum.com.br/produtos/fotos/sync_mirakl/705002/xlarge/Macbook-Air-A3113-Mcbk4ll-2024-13-6-M3-16gb-Ram-256gb-SSD-Midnight_1755904185.png",
+        image: "https://mac24h.vn/macbook-air-m3-13-inch-2024.html",
         description: "Laptop mỏng nhẹ, phù hợp học tập và làm việc."
     },
     {
